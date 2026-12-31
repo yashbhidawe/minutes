@@ -50,7 +50,7 @@ export function SiteFooter({ locale = "en" }: { locale?: Locale }) {
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-2 border-t border-stone-100 dark:border-stone-800 pt-6">
-          <p className="text-[11px] text-stone-400 dark:text-stone-500">© 2026 Minutes.</p>
+          <p className="text-[11px] text-stone-400 dark:text-stone-500">© {Math.max(2027, new Date().getFullYear())} Minutes.</p>
           <p className="text-[11px] font-mono text-stone-400 dark:text-stone-500">{c.noBots}</p>
         </div>
       </div>
